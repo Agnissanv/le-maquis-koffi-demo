@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>QG-Resto - Modele Bootstrap 4 pour restaurant</title>
+    <meta name="description" content="QG-Resto">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- CSS externe -->
+    <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="vendor/select2/select2.min.css">
+    <link rel="stylesheet" href="vendor/owlcarousel/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdn.rawgit.com/noelboss/featherlight/1.7.13/release/featherlight.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tempusdominus-bootstrap-4/5.0.1/css/tempusdominus-bootstrap-4.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.8.1/css/brands.css">
+
+    <!-- Polices de caractères -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,700|Josefin+Sans:300,400,700">
+    <link rel="stylesheet" href="https://cdn.linearicons.com/free/1.0.0/icon-font.min.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.min.css">
+
+    <!-- Modernizr JS for IE8 support of HTML5 elements and media queries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.js"></script>
+
+</head>
+<body data-spy="scroll" data-target="#navbar" class="static-layout">
+	<div id="side-nav" class="sidenav">
+	<a href="javascript:void(0)" id="side-nav-close">&times;</a>
+	
+	<div class="sidenav-content">
+		<p>
+			Kuncen WB1, Wirobrajan 10010, DIY je mange
+		</p>
+		<p>
+			<span class="fs-16 primary-color">(+225) 0769398708</span>
+		</p>
+		<p>info@QG-Resto.com</p>
+	</div>
+</div>	<div id="side-search" class="sidenav">
+	<a href="javascript:void(0)" id="side-search-close">&times;</a>
+	<div class="sidenav-content">
+		<form action="">
+
+			<div class="input-group md-form form-sm form-2 pl-0">
+			  <input class="form-control my-0 py-1 red-border" type="text" placeholder="Search" aria-label="Search">
+			  <div class="input-group-append">
+			    <button class="input-group-text red lighten-3" id="basic-text1">
+			    	<i class="fas fa-search text-grey" aria-hidden="true"></i>
+			    </button>
+			  </div>
+			</div>
+
+		</form>
+	</div>
+	
+ 	
+</div>	<div id="canvas-overlay"></div>
+	<div class="boxed-page">
+		<nav id="navbar-header" class="navbar navbar-expand-lg">
+    <div class="container">
+        <a class="navbar-brand navbar-brand-center d-flex align-items-center p-0 only-mobile" href="/">
+            <img src="img/logo.png" alt="">
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="lnr lnr-menu"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-between" id="navbarSupportedContent">
+            <ul class="navbar-nav d-flex justify-content-between">
+                <li class="nav-item only-desktop">
+                    <a class="nav-link" id="side-nav-open" href="#">
+                        <span class="lnr lnr-menu"></span>
+                    </a>
+                </li>
+                <div class="d-flex flex-lg-row flex-column">
+                    <li class="nav-item active">
+                        <a class="nav-link" href="/">Accueil <span class="sr-only">(current)</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">À propos</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                          Plats spéciaux
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                          <a class="dropdown-item" href="special-dishes.html">Foutou Banane Sauce Graine à l'Ivoirienne</a>
+                          <a class="dropdown-item" href="special-dishes.html">Alloco Poisson Frit</a>
+                        </div>
+                    </li>
+                </div>
+            </ul>
+            
+            <a class="navbar-brand navbar-brand-center d-flex align-items-center only-desktop" href="#">
+                <img src="img/logo.png" alt="">
+            </a>
+            <ul class="navbar-nav d-flex justify-content-between">
+                <div class="d-flex flex-lg-row flex-column">
+                    <li class="nav-item active">
+                        <a class="nav-link" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="team.html">Équipe</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="reservation.html">Réservation</a>
+                    </li>
+                </div>
+                <li class="nav-item">
+                    <a id="side-search-open" class="nav-link" href="#">
+                        <span class="lnr lnr-magnifier"></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>		
+
+
+
+
+<div class="hero">
+  <div class="container">
+	<div class="row d-flex align-items-center">
+		<div class="col-lg-6 hero-left">
+		    <h1 class="display-4 mb-5">Le goût authentique d'Abidjan, livré chez vous.</h1>
+		    <div class="mb-2">
+		    	<a class="btn btn-primary btn-shadow btn-lg" href="#" role="button">Explore Menu</a>
+			    <a class="btn btn-icon btn-lg" href="https://player.vimeo.com/video/33110953" data-featherlight="iframe" data-featherlight-iframe-allowfullscreen="true">
+			    	<span class="lnr lnr-film-play"></span>
+			    	Lire la vidéo
+			    </a>
+		    </div>
+		   
+		    <ul class="hero-info list-unstyled d-flex text-center mb-0">
+		    	<li class="border-right">
+		    		<span class="lnr lnr-rocket"></span>
+		    		<h5>
+		    			Livraison rapide
+		    		</h5>
+		    	</li>
+		    	<li class="border-right">
+		    		<span class="lnr lnr-leaf"></span>
+		    		<h5>
+		    			Nourriture fraîche
+		    		</h5>
+		    	</li>
+		    	<li class="">
+		    		<span class="lnr lnr-bubble"></span>
+		    		<h5>
+		    			Assistance 24h/24 et 7j/7
+		    		</h5>
+		    	</li>
+		    </ul>
+
+	    </div>
+	    <div class="col-lg-6 hero-right">
+	    	<div class="owl-carousel owl-theme hero-carousel">
+			    <div class="item">
+			    	<img class="img-fluid" src="img/hero-1.jpg" alt="">
+			    </div>
+			    <div class="item">
+			    	<img class="img-fluid" src="img/hero-2.jpg" alt="">
+			    </div>
+			    <div class="item">
+			    	<img class="img-fluid" src="img/hero-3.jpg" alt="">
+			    </div>
+			</div>
+	    </div>
+	</div>
+  </div>
+</div>		
+
+<!-- Section d'accueil -->
+<section id="gtco-welcome" class="bg-white section-padding">
+    <div class="container">
+        <div class="section-content">
+            <div class="row">
+                <div class="col-sm-5 img-bg d-flex shadow align-items-center justify-content-center justify-content-md-end img-2" style="background-image: url(img/hero-2.jpg);">
+                    
+                </div>
+                <div class="col-sm-7 py-5 pl-md-0 pl-4">
+                    <div class="heading-section pl-lg-5 ml-md-5">
+                        <span class="subheading">
+                            À propos
+                        </span>
+                        <h2>
+                            Bienvenue chez QG-Resto
+                        </h2>
+                    </div>
+                    <div class="pl-lg-5 ml-md-5">
+                        <p>Bienvenue chez <b>QG-Resto</b>, votre nouvelle destination gastronomique à Abidjan. Nous sélectionnons 
+                            rigoureusement nos produits locaux pour vous offrir une expérience sensorielle unique. Que ce soit pour 
+                            un déjeuner d'affaires ou un dîner en famille, découvrez une carte variée où la finesse des desserts 
+                            rencontre l'authenticité de nos plats braisés.
+                        </p>
+                        <h3 class="mt-5">Recette Spéciale</h3>
+                        <div class="row">
+                            <div class="col-4">
+                                <a href="#" class="thumb-menu">
+                                    <img class="img-fluid img-cover" src="img/hero-2.jpg" alt="" />
+                                    <h6>Carpe Frite & Frites de Pommes de Terre</h6>
+                                </a>
+                            </div>
+                            <div class="col-4">
+                                <a href="#" class="thumb-menu">
+                                    <img class="img-fluid img-cover" src="img/hero-1.jpg" alt="" />
+                                    <h6>Poulet Braisé & Riz Cantonnais à l'Ivoirienne</h6>
+                                </a>
+                            </div>
+                            <div class="col-4">
+                                <a href="#" class="thumb-menu">
+                                    <img class="img-fluid img-cover" src="img/hero-3.jpg" alt="" />
+                                    <h6>Brochettes de Poulet Grillées & Frites de Pommes de Terre</h6>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Fin de la section d'accueil -->	
+ 
+
+<!-- Section des plats spéciaux -->
+<section id="gtco-special-dishes" class="bg-grey section-padding">
+    <div class="container">
+        <div class="section-content">
+            <div class="heading-section text-center">
+                <span class="subheading">
+                    Spécialités
+                </span>
+                <h2>
+                    Plats Spéciaux
+                </h2>
+            </div>
+            <div class="row mt-5">
+                <div class="col-lg-5 col-md-6 align-self-center py-5">
+                    <h2 class="special-number">01.</h2>
+                    <div class="dishes-text">
+                        <h3><span>Foutou Banane</span><br> Sauce Graine à l'Ivoirienne</h3>
+                        <p class="pt-3">Un foutou pilonné main à la texture ferme et souple, servi avec une sauce graine onctueuse 
+                            et des morceaux de viande de bœuf fondants pour un goût authentique. <br>
+                           <b> L'essentiel du terroir, la finesse en plus.</b></p>
+                        <h3 class="special-dishes-price">5.000 FCFA</h3>
+                        <a href="#" class="btn-primary mt-3">Réserver une table</a>
+                        <a href="#" class="btn-primary mt-3">Commander</a>
+                    </div>
+                </div>
+                <div class="col-lg-5 offset-lg-2 col-md-6 align-self-center mt-4 mt-md-0">
+                    <img src="img/foutou_sauce_graine.jpg" alt="" class="img-fluid shadow w-100">
+                </div>
+            </div>
+            <div class="row mt-5">
+                <div class="col-lg-5 col-md-6 align-self-center order-2 order-md-1 mt-4 mt-md-0">
+                    <img src="img/alloco_poisson.jpg" alt="" class="img-fluid shadow w-100">
+                </div>
+                <div class="col-lg-5 offset-lg-2 col-md-6 align-self-center order-1 order-md-2 py-5">
+                    <h2 class="special-number">02.</h2>
+                    <div class="dishes-text">
+                        <h3><span>Alloco</span><br> Poisson Frit</h3>
+                        <p class="pt-3">Une dorade entière croustillante accompagnée d'un alloco caramélisé à souhait, servie avec 
+                            notre piment noir et vert acidulée.<br>
+                           <b> Simple, authentique, irrésistible.</b>
+                        </p>
+                        <h3 class="special-dishes-price">4.500 FCFA</h3>
+                        <a href="#" class="btn-primary mt-3">réserver une table <span><i class="fa fa-long-arrow-right"></i></span></a>
+                        <a href="#" class="btn-primary mt-3">commander <span><i class="fa fa-long-arrow-right"></i></span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Fin de la section Plats spéciaux -->		
+
+<!-- Menu Section -->
+<section id="gtco-menu" class="section-padding">
+    <div class="container">
+        <div class="section-content">
+            <div class="row mb-5">
+                <div class="col-md-12">
+                    <div class="heading-section text-center">
+                        <span class="subheading">
+                            Spécialités
+                        </span>
+                        <h2>
+                            Notre menu
+                        </h2>
+                    </div>  
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 menu-wrap">
+                    <div class="heading-menu">
+                        <h3 class="text-center mb-5">Plat d'entrée</h3>
+                    </div>
+                    <div class="menus d-flex align-items-center">
+                        <div class="menu-img rounded-circle">
+                            <img class="img-fluid" src="img/entre1.jpg" alt="">
+                        </div>
+                        <div class="text-wrap">
+                            <div class="row align-items-start">
+                                <div class="col-8">
+                                    <h4>Salade de l'Océan à l'Avocat et Œufs Fondants</h4>
+                                </div>
+                                <div class="col-4">
+                                    <h4 class="text-muted menu-price">3.500 FCFA</h4>
+                                </div>
+                            </div>
+                            <p>Un assortiment de tranches d'avocat crémeuses, de tomates cerises juteuses et d'œufs durs, le tout 
+                                parsemé de coriandre fraîche pour une entrée vitaminée.</p>
+                        </div>
+                    </div>
+                    <div class="menus d-flex align-items-center">
+                        <div class="menu-img rounded-circle">
+                            <img class="img-fluid" src="img/entre2.jpg" alt="">
+                        </div>
+                        <div class="text-wrap">
+                            <div class="row align-items-start">
+                                <div class="col-8">
+                                    <h4>Cheesecake Salé aux Légumes Croquants</h4>
+                                </div>
+                                <div class="col-4">
+                                    <h4 class="text-muted menu-price">4.500 FCFA</h4>
+                                </div>
+                            </div>
+                            <p>Un tartare multicolore de tomates, carottes et concombres frais sur une base de crème fondante et un 
+                                biscuit craquant pour une entrée tout en relief.</p>
+                        </div>
+                    </div>
+                    <div class="menus d-flex align-items-center">
+                        <div class="menu-img rounded-circle">
+                            <img class="img-fluid" src="img/entre3.jpg" alt="">
+                        </div>
+                        <div class="text-wrap">
+                            <div class="row align-items-start">
+                                <div class="col-8">
+                                    <h4>Salade Macédoine Royale à l'Œuf</h4>
+                                </div>
+                                <div class="col-4">
+                                    <h4 class="text-muted menu-price">3.500 FCFA</h4>
+                                </div>
+                            </div>
+                            <p>Une mosaïque de légumes croquants liés par une mayonnaise onctueuse, élégamment dressée et surmontée 
+                                d'un œuf dur fondant pour une mise en bouche fraîche et légère.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 menu-wrap">
+                    <div class="heading-menu">
+                        <h3 class="text-center mb-5">Plat de résistance</h3>
+                    </div>
+                    <div class="menus d-flex align-items-center">
+                        <div class="menu-img rounded-circle">
+                            <img class="img-fluid" src="img/tchep_poisson.jpg" alt="">
+                        </div>
+                        <div class="text-wrap">
+                            <div class="row align-items-start">
+                                <div class="col-8">
+                                    <h4>Tchep Poisson</h4>
+                                </div>
+                                <div class="col-4">
+                                    <h4 class="text-muted menu-price">6.000 FCFA</h4>
+                                </div>
+                            </div>
+                            <p>Un riz parfumé aux saveurs du large, servi avec un poisson braisé farci, des crevettes sautées et des 
+                                légumes fondants pour une expérience sénégalaise authentique.</p>
+                        </div>
+                    </div>
+                    <div class="menus d-flex align-items-center">
+                        <div class="menu-img rounded-circle">
+                            <img class="img-fluid" src="img/garba_choco.jpg" alt="">
+                        </div>
+                        <div class="text-wrap">
+                            <div class="row align-items-start">
+                                <div class="col-8">
+                                    <h4>Garba Choco</h4>
+                                </div>
+                                <div class="col-4">
+                                    <h4 class="text-muted menu-price">3.000 FCFA</h4>
+                                </div>
+                            </div>
+                            <p>Une semoule d'attiéké fine et grainée, servie avec des morceaux de thon frit croustillants, des 
+                                oignons frais, des tomates concassées et du piment vert pour un choc des saveurs 100% Babi.</p>
+                        </div>
+                    </div>
+                    <div class="menus d-flex align-items-center">
+                        <div class="menu-img rounded-circle">
+                            <img class="img-fluid" src="img/placali_cope.jpg" alt="">
+                        </div>
+                        <div class="text-wrap">
+                            <div class="row align-items-start">
+                                <div class="col-8">
+                                    <h4>Placali Sauce Côpê</h4>
+                                </div>
+                                <div class="col-4">
+                                    <h4 class="text-muted menu-price">4.500 FCFA</h4>
+                                </div>
+                            </div>
+                            <p>Une pâte de manioc fermentée à la texture fondante, accompagnée d'une sauce gombo (côpê) bien gluante 
+                                garnie de crabes, de poissons fumés et de morceaux de viande savoureux.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 menu-wrap">
+                    <div class="heading-menu">
+                        <h3 class="text-center mb-5">Plat de dessert</h3>
+                    </div>
+                    <div class="menus d-flex align-items-center">
+                        <div class="menu-img rounded-circle">
+                            <img class="img-fluid" src="img/desert1.jpg" alt="">
+                        </div>
+                        <div class="text-wrap">
+                            <div class="row align-items-start">
+                                <div class="col-8">
+                                    <h4>Fondant Intense au Chocolat et Sorbet Framboise</h4>
+                                </div>
+                                <div class="col-4">
+                                    <h4 class="text-muted menu-price">5.000 FCFA</h4>
+                                </div>
+                            </div>
+                            <p>Un cœur coulant au chocolat noir pure origine, surmonté d'une boule de sorbet framboise acidulée 
+                                pour un contraste chaud-froid irrésistible.</p>
+                        </div>
+                    </div>
+                    <div class="menus d-flex align-items-center">
+                        <div class="menu-img rounded-circle">
+                            <img class="img-fluid" src="img/desert2.jpg" alt="">
+                        </div>
+                        <div class="text-wrap">
+                            <div class="row align-items-start">
+                                <div class="col-8">
+                                    <h4>Mousse Tropicale Mangue & Passion</h4>
+                                </div>
+                                <div class="col-4">
+                                    <h4 class="text-muted menu-price">4.000 FCFA</h4>
+                                </div>
+                            </div>
+                            <p>Une crème aérienne à la mangue surmontée de dés de fruits frais et d'un coulis de passion acidulé 
+                                pour une fin de repas légère et exotique.</p>
+                        </div>
+                    </div>
+                    <div class="menus d-flex align-items-center">
+                        <div class="menu-img rounded-circle">
+                            <img class="img-fluid" src="img/desert3.jpg" alt="">
+                        </div>
+                        <div class="text-wrap">
+                            <div class="row align-items-start">
+                                <div class="col-8">
+                                    <h4>Tarte Tatin Moelleuse aux Pommes Caramélisées</h4>
+                                </div>
+                                <div class="col-4">
+                                    <h4 class="text-muted menu-price">3.500 FCFA</h4>
+                                </div>
+                            </div>
+                            <p>Un gâteau fondant généreusement garni de quartiers de pommes rôties au beurre et nappées d'un caramel 
+                                onctueux pour un plaisir gourmand et réconfortant.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- End of menu Section -->		
+<!-- Section Témoignages-->
+<section id="gtco-testimonial" class="overlay bg-fixed section-padding" style="background-image: url(img/testi-bg.jpg);">
+    <div class="container">
+        <div class="section-content">
+            <div class="heading-section text-center">
+                <span class="subheading">
+                    Témoignage
+                </span>
+                <h2>
+                    Client satisfait
+                </h2>
+            </div>
+            <div class="row">
+                <!-- Témoignage -->
+                <div class="testi-content testi-carousel owl-carousel">
+                    <div class="testi-item">
+                        <i class="testi-icon fa fa-3x fa-quote-left"></i>
+                        <p class="testi-text">Le Garba est juste incroyable ! Le thon est bien croustillant et l'attiéké est d'une finesse rare. On sent vraiment le goût authentique du pays à chaque bouchée.</p>
+                        <p class="testi-author">Koffi Franck</p>
+                        <p class="testi-desc">Client <span>Fidèle</span></p>
+                    </div>
+                    <div class="testi-item">
+                        <i class="testi-icon fa fa-3x fa-quote-left"></i>
+                        <p class="testi-text">Le Placali sauce côpê m'a rappelé les repas de mon enfance. Le service est rapide et l'accueil est chaleureux. C'est devenu ma cantine officielle à Marcory !</p>
+                        <p class="testi-author">Marie-Evelyne Kouassi</p>
+                        <p class="testi-desc">Entrepreneuse <span>Digital</span></p>
+                    </div>
+                    <div class="testi-item">
+                        <i class="testi-icon fa fa-3x fa-quote-left"></i>
+                        <p class="testi-text">Ne partez pas sans goûter le fondant au chocolat. Le mélange avec le sorbet est une explosion de saveurs. Une adresse que je recommande à 100%.</p>
+                        <p class="testi-author">Jean-Philippe Gohou</p>
+                        <p class="testi-desc">Responsable Marketing chez <span>E-Commerce CI</span></p>
+                    </div>
+                </div>
+                <!-- Fin des Témoignages -->
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Fin de la section Témoignages-->		
+ 
+
+<!-- Team Section -->
+<section id="gtco-team" class="bg-white section-padding">
+    <div class="container">
+        <div class="section-content">
+            <div class="heading-section text-center">
+                <span class="subheading">
+                    Spécialités
+                </span>
+                <h2>
+                    Notre Équipe
+                </h2>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="team-card mb-5">
+                        <img class="img-fluid" src="img/chef-1.jpg" alt="">
+                        <div class="team-desc">
+                            <h4 class="mb-0">Agnissan Isaac</h4>
+                            <p class="mb-1">PDG</p>
+                            <ul class="list-inline mb-0 team-social-links">
+                                <li class="list-inline-item">
+                                    <a href="#">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="#">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="#">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="#">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="team-card mb-5">
+                        <img class="img-fluid" src="img/chef-2.jpg" alt="">
+                        <div class="team-desc">
+                            <h4 class="mb-0">Daniel Zadi</h4>
+                            <p class="mb-1">Chef</p>
+                            <ul class="list-inline mb-0 team-social-links">
+                                <li class="list-inline-item">
+                                    <a href="#">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="#">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="#">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="#">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="team-card mb-5">
+                        <img class="img-fluid" src="img/chef-3.jpg" alt="">
+                        <div class="team-desc">
+                            <h4 class="mb-0">Yasmine koné</h4>
+                            <p class="mb-1">Chef</p>
+                            <ul class="list-inline mb-0 team-social-links">
+                                <li class="list-inline-item">
+                                    <a href="#">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="#">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="#">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="#">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- End of Team Section -->		
+ 
+<!-- Réservation Section -->
+<section id="gtco-reservation" class="bg-fixed bg-white section-padding overlay" style="background-image: url(img/reservation-bg.jpg);">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-5">
+                <div class="section-content bg-white p-5 shadow">
+                    <div class="heading-section text-center">
+                        <span class="subheading">
+                            Réservation
+                        </span>
+                        <h2>
+                            Réserver Maintenant
+                        </h2>
+                    </div>
+                    <form method="post" name="contact-us" action="">
+                        <div class="row">
+                            <div class="col-md-12 form-group">
+                                <input type="text" class="form-control" id="name" name="name" placeholder="Nom">
+                            </div>
+                            <div class="col-md-12 form-group">
+                                <input type="text" class="form-control" id="email" name="email" placeholder="Email">
+                            </div>
+                            <div class="col-md-12 form-group">
+                                <input type="number" class="form-control" id="phoneNumber" name="phoneNumber" placeholder="Téléphone">
+                            </div>
+                            <div class="col-md-6 form-group">
+                                <div class="input-group date" id="datetimepicker4" data-target-input="nearest">
+                                    <input type="text" class="form-control datetimepicker-input" data-target="#datetimepicker4" placeholder="Date" />
+                                    <div class="input-group-append" data-target="#datetimepicker4" data-toggle="datetimepicker">
+                                        <div class="input-group-text">
+                                            <span class="lnr lnr-calendar-full"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 form-group">
+                                <div class="input-group date" id="datetimepicker3" data-target-input="nearest">
+                                    <input type="text" class="form-control datetimepicker-input" data-target="#datetimepicker3" placeholder="Heure" />
+                                    <div class="input-group-append" data-target="#datetimepicker3" data-toggle="datetimepicker">
+                                        <div class="input-group-text">
+                                            <span class="lnr lnr-clock"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-12 form-group">
+                                <select class="form-control" id="selectPerson">
+                                    <option></option>
+                                    <option>1</option>
+                                    <option>2</option>
+                                    <option>3</option>
+                                    <option>4</option>
+                                    <option>5</option>
+                                </select>
+                            </div>
+                 
+                            <div class="col-md-12 form-group">
+                                <textarea class="form-control" id="message" name="message" rows="6" placeholder="Votre Message..."></textarea>
+                            </div>
+                            <div class="col-md-12 text-center">
+                                <button class="btn btn-primary btn-shadow btn-lg" type="submit" name="submit">Envoyer</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</section>
+<!-- End of Reservation Section -->		
+ 
+
+
+
+
+<footer class="mastfoot pb-5 bg-white section-padding pb-0">
+    <div class="inner container">
+         <div class="row">
+         	<div class="col-lg-4">
+         		<div class="footer-widget pr-lg-5 pr-0">
+         			<img src="img/logo.png" class="img-fluid footer-logo mb-3" alt="">
+	         		<p>Votre rendez-vous gourmand quotidien. Des ingrédients frais, des recettes traditionnelles et une ambiance conviviale pour vos moments en famille ou entre amis.</p>
+	         		<nav class="nav nav-mastfoot justify-content-start">
+		                <a class="nav-link" href="#">
+		                	<i class="fab fa-facebook-f"></i>
+		                </a>
+		                <a class="nav-link" href="#">
+		                	<i class="fab fa-twitter"></i>
+		                </a>
+		                <a class="nav-link" href="#">
+		                	<i class="fab fa-instagram"></i>
+		                </a>
+		            </nav>
+         		</div>
+         		
+         	</div>
+         	<div class="col-lg-4">
+         		<div class="footer-widget px-lg-5 px-0">
+         			<h4>Nos Horaires </h4>
+	         		<ul class="list-unstyled open-hours">
+		                <li class="d-flex justify-content-between"><span>Lundi</span><span>09:00 - 21:00</span></li>
+		                <li class="d-flex justify-content-between"><span>Mardi</span><span>09:00 - 22:00</span></li>
+		                <li class="d-flex justify-content-between"><span>Mercredi</span><span>09:00 - 22:00</span></li>
+		                <li class="d-flex justify-content-between"><span>Jeudi</span><span>09:00 - 22:00</span></li>
+		                <li class="d-flex justify-content-between"><span>Vendredi</span><span>08:00 - 23:00</span></li>
+		                <li class="d-flex justify-content-between"><span>Samedi</span><span>08:00 - 00:00</span></li>
+		                <li class="d-flex justify-content-between"><span>Dimanche</span><span> Fermé</span></li>
+		              </ul>
+         		</div>
+         		
+         	</div>
+
+         	<div class="col-lg-4">
+         		<div class="footer-widget pl-lg-5 pl-0">
+         			<h4>Nos Actualités</h4>
+	         		<p>Inscrivez-vous pour recevoir nos suggestions du chef et des offres exclusives directement dans votre boîte mail.</p>
+	         		<form id="newsletter">
+						<div class="form-group">
+							<input type="email" class="form-control" id="emailNewsletter" aria-describedby="emailNewsletter" placeholder="Enter email">
+						</div>
+						<button type="submit" class="btn btn-primary w-100">S'inscrire</button>
+					</form>
+         		</div>
+         		
+         	</div>
+         	<div class="col-md-12 d-flex align-items-center">
+         		<p class="mx-auto text-center mb-0">© Copyright 2026. Tous droits réservés. <a href="#" >QG-Resto</a></p>
+         	</div>
+            
+        </div>
+    </div>
+</footer>	
+</div>
+</div>
+
+
+
+
+	<!-- External JS -->
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.22.2/moment.min.js"></script>
+	<script src="vendor/bootstrap/popper.min.js"></script>
+	<script src="vendor/bootstrap/bootstrap.min.js"></script>
+	<script src="vendor/select2/select2.min.js "></script>
+	<script src="vendor/owlcarousel/owl.carousel.min.js"></script>
+	<script src="https://cdn.rawgit.com/noelboss/featherlight/1.7.13/release/featherlight.min.js"></script>
+	<script src="vendor/stellar/jquery.stellar.js" type="text/javascript" charset="utf-8"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/tempusdominus-bootstrap-4/5.0.1/js/tempusdominus-bootstrap-4.min.js"></script>
+
+	<!-- Main JS -->
+	<script src="js/app.min.js "></script>
+</body>
+</html>
